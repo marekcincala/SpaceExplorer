@@ -1,0 +1,9 @@
+/* Fotografie planet pouze na uvodni strance */
+#planety .home-planet-photo {
+    display: block;
+    width: 100px;
+    height: 80px;
+    object-fit: contain;
+    background-color: #050608;
+    margin-bottom: 12px;
+}

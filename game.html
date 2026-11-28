@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asteroid Catcher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SPACE EXPLORER</h1>
+
+        <nav>
+            <a href="index.html">Úvod</a>
+            <a href="planets.html">Planety</a>
+            <a href="missions.html">Vesmírné mise</a>
+            <a href="facts.html">Zajímavosti</a>
+            <a href="quiz.html">Kvíz</a>
+            <a href="game.html" class="active" aria-current="page">Minihra</a>
+            <a href="links.html">Zdroje</a>
+    
+        </nav>
+    </header>
+
+    <main>
+
+        <h2>Asteroid Catcher</h2>
+
+        <p>
+    Znič padající asteroidy pomocí laserového děla.
+    Pokud asteroid propadne dolů, přijdeš o život.
+</p>
+
+<p>
+    Ovládání: pohyb myší nebo šipkami.
+    Střelba: levé tlačítko myši nebo mezerník.
+</p>
+
+       
+<div class="game-info">
+    <p>Skóre: <span id="score">0</span></p>
+    <p>Úroveň: <span id="level">1</span></p>
+    <p>Životy: <span id="lives">♥ ♥ ♥</span></p>
+    <p>Čas: <span id="survival">0</span> s</p>
+    <p>Rekord: <span id="record">0</span> s</p>
+</div>
+
+
+        <div id="game-area">
+            <div id="ship"></div>
+        </div>
+
+        <p id="message">Jsi připraven na vesmírnou misi?</p>
+
+        <button id="start-button" class="button">
+            Spustit hru
+        </button>
+
+    </main>
+
+    <footer>
+        <p>Space Explorer | Školní projekt 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

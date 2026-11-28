@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merkur | Space Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="planet-detail.css">
+</head>
+<body class="planet-page">
+<header>
+<h1>SPACE EXPLORER</h1>
+<nav>
+<a href="index.html">Úvod</a>
+<a aria-current="page" class="active" href="planets.html">Planety</a>
+<a href="missions.html">Vesmírné mise</a>
+<a href="facts.html">Zajímavosti</a>
+<a href="quiz.html">Kvíz</a>
+<a href="game.html">Minihra</a>
+<a href="links.html">Zdroje</a>
+</nav>
+</header>
+    <nav class="planet-nav" aria-label="Navigace planety">
+        <a href="planets.html">← Všechny planety</a>
+        <a href="#udaje">Základní údaje</a>
+        <a href="#vlastnosti">Vlastnosti</a>
+        <a href="#zajimavosti">Zajímavosti</a>
+        <a href="#vyzkum">Výzkum</a>
+    </nav>
+    <section class="planet-hero">
+        <div class="planet-hero-text">
+            <p class="planet-label">SLUNEČNÍ SOUSTAVA / 01</p>
+            <h2>Merkur</h2>
+            <p>Nejmenší planeta sluneční soustavy a nejbližší planeta ke Slunci.</p>
+            <a class="button" href="#udaje">Prozkoumat planetu ↓</a>
+        </div>
+        <div class="planet-visual">
+            <div class="planet-icon mercury" aria-hidden="true"></div>
+            <img class="planet-photo wide-photo" src="https://science.nasa.gov/wp-content/uploads/2023/05/mercury-from-messenger-pia15160-1920x640-1.jpg?w=1536" alt="Merkur – snímek z NASA Science" onerror="this.hidden = true">
+        </div>
+    </section>
+    <main>
+        <p class="photo-note">Online snímek: <a href="https://science.nasa.gov/mercury/" target="_blank" rel="noopener noreferrer">NASA / JHUAPL / Carnegie Institution of Washington</a>. Bez připojení se zobrazí CSS ilustrace.</p>
+        <section id="udaje">
+            <h2>Základní údaje</h2>
+            <div class="planet-facts">
+                <div><small>Typ planety</small><strong>Kamenná planeta</strong></div>
+                <div><small>Střední průměr</small><strong>4 879 km</strong></div>
+                <div><small>Vzdálenost od Slunce</small><strong>58 mil. km</strong></div>
+                <div><small>Doba oběhu</small><strong>88 dní</strong></div>
+            </div>
+        </section>
+        <section class="planet-story" id="vlastnosti">
+            <h2>Vlastnosti planety</h2>
+            <p>Povrch Merkuru je pokrytý krátery. Místo husté atmosféry má jen velmi řídkou exosféru, takže povrch nedokáže účinně udržovat teplo.</p>
+        </section>
+        <section class="planet-story" id="zajimavosti">
+            <h2>Zajímavosti</h2>
+            <p>Během dne může být povrch velmi horký, zatímco v noci teplota výrazně klesá. Merkur nemá žádné měsíce.</p>
+        </section>
+        <section class="planet-story" id="vyzkum">
+            <h2>Historie a výzkum</h2>
+            <p>První průlety kolem Merkuru provedla sonda Mariner 10 v letech 1974 a 1975. Sonda MESSENGER později mapovala planetu z oběžné dráhy.</p>
+            <a href="missions.html">Další vesmírné mise →</a>
+        </section>
+        <section class="planet-story">
+            <h2>Zdroje</h2>
+            <p>Podrobnější informace a fotografie najdeš na <a href="https://science.nasa.gov/mercury/" target="_blank" rel="noopener noreferrer">NASA Science – Merkur ↗</a>. Číselné hodnoty jsou přibližné.</p>
+        </section>
+        <div class="planet-pagination">
+            <a class="button" href="planets.html">← Přehled planet</a>
+            <a class="button" href="venus.html">Venuše →</a>
+        </div>
+    </main>
+    <footer><p>Space Explorer | Školní projekt 2026</p></footer>
+</body>
+</html>

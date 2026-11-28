@@ -1,0 +1,49 @@
+/* Doplnujici vzhled vesmirnych misi */
+.mission-page .planet-hero h2 {
+    font-size: clamp(42px, 6vw, 72px);
+}
+.mission-illustration {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+    gap: 18px;
+}
+.mission-card {
+    background-color: #18212d;
+    border: 1px solid #354151;
+    display: flex;
+    flex-direction: column;
+}
+.mission-card img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+    background-color: #030405;
+}
+.mission-card-text {
+    padding: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.mission-card h3 {
+    font-size: 23px;
+    margin: 0;
+    color: #68b0ff;
+}
+.mission-card p { line-height: 1.5; }
+.mission-card .button { margin-top: auto; }
+.mission-card:hover { border-color: #68b0ff; }
+.mission-page .planet-nav a { display: inline-block; }
+
+/* Fotografie v detailu zobrazujeme cele, bez orezu. */
+.mission-page .planet-visual img { object-fit: contain; }
+.mission-page .photo-note a { color: #68b0ff; }
+.mission-card img[alt*="Vostoku"] { object-position: center 42%; }

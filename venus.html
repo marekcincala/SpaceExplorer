@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venuše | Space Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="planet-detail.css">
+</head>
+<body class="planet-page">
+<header>
+<h1>SPACE EXPLORER</h1>
+<nav>
+<a href="index.html">Úvod</a>
+<a aria-current="page" class="active" href="planets.html">Planety</a>
+<a href="missions.html">Vesmírné mise</a>
+<a href="facts.html">Zajímavosti</a>
+<a href="quiz.html">Kvíz</a>
+<a href="game.html">Minihra</a>
+<a href="links.html">Zdroje</a>
+</nav>
+</header>
+    <nav class="planet-nav" aria-label="Navigace planety">
+        <a href="planets.html">← Všechny planety</a>
+        <a href="#udaje">Základní údaje</a>
+        <a href="#vlastnosti">Vlastnosti</a>
+        <a href="#zajimavosti">Zajímavosti</a>
+        <a href="#vyzkum">Výzkum</a>
+    </nav>
+    <section class="planet-hero">
+        <div class="planet-hero-text">
+            <p class="planet-label">SLUNEČNÍ SOUSTAVA / 02</p>
+            <h2>Venuše</h2>
+            <p>Druhá planeta od Slunce, ukrytá pod hustou vrstvou oblaků.</p>
+            <a class="button" href="#udaje">Prozkoumat planetu ↓</a>
+        </div>
+        <div class="planet-visual">
+            <div class="planet-icon venus" aria-hidden="true"></div>
+            <img class="planet-photo wide-photo" src="https://science.nasa.gov/wp-content/uploads/2023/05/venus-mariner-10-pia23791-1920x640-1.jpg?w=1536" alt="Venuše – snímek z NASA Science" onerror="this.hidden = true">
+        </div>
+    </section>
+    <main>
+        <p class="photo-note">Online snímek: <a href="https://science.nasa.gov/venus/" target="_blank" rel="noopener noreferrer">NASA/JPL-Caltech</a>. Bez připojení se zobrazí CSS ilustrace.</p>
+        <section id="udaje">
+            <h2>Základní údaje</h2>
+            <div class="planet-facts">
+                <div><small>Typ planety</small><strong>Kamenná planeta</strong></div>
+                <div><small>Střední průměr</small><strong>12 104 km</strong></div>
+                <div><small>Vzdálenost od Slunce</small><strong>108 mil. km</strong></div>
+                <div><small>Doba oběhu</small><strong>225 dní</strong></div>
+            </div>
+        </section>
+        <section class="planet-story" id="vlastnosti">
+            <h2>Vlastnosti planety</h2>
+            <p>Atmosféra obsahuje především oxid uhličitý. Silný skleníkový efekt udržuje povrch velmi horký, přestože je Merkur blíže Slunci.</p>
+        </section>
+        <section class="planet-story" id="zajimavosti">
+            <h2>Zajímavosti</h2>
+            <p>Venuše se otáčí opačným směrem než většina planet. Její otočení kolem osy trvá déle než oběh kolem Slunce. Nemá žádné měsíce.</p>
+        </section>
+        <section class="planet-story" id="vyzkum">
+            <h2>Historie a výzkum</h2>
+            <p>V roce 1962 kolem ní proletěla sonda Mariner 2. Sonda Magellan později mapovala povrch radarem, který dokázal proniknout přes oblaka.</p>
+            <a href="missions.html">Další vesmírné mise →</a>
+        </section>
+        <section class="planet-story">
+            <h2>Zdroje</h2>
+            <p>Podrobnější informace a fotografie najdeš na <a href="https://science.nasa.gov/venus/" target="_blank" rel="noopener noreferrer">NASA Science – Venuše ↗</a>. Číselné hodnoty jsou přibližné.</p>
+        </section>
+        <div class="planet-pagination">
+            <a class="button" href="mercury.html">← Merkur</a>
+            <a class="button" href="earth.html">Země →</a>
+        </div>
+    </main>
+    <footer><p>Space Explorer | Školní projekt 2026</p></footer>
+</body>
+</html>

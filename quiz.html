@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kvíz | Space Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>SPACE EXPLORER</h1>
+        <nav>
+            <a href="index.html">Úvod</a>
+            <a href="planets.html">Planety</a>
+            <a href="missions.html">Vesmírné mise</a>
+            <a href="facts.html">Zajímavosti</a>
+            <a href="quiz.html" class="active" aria-current="page">Kvíz</a>
+            <a href="game.html">Minihra</a>
+            <a href="links.html">Zdroje</a>
+
+        </nav>
+    </header>
+    <main>
+        <h2>Vesmírný kvíz</h2>
+        <p>Odpověz na pět otázek a zjisti, kolik toho o vesmíru víš.</p>
+        <form id="quiz-form">
+            <fieldset>
+                <legend>1. Která planeta je největší?</legend>
+                <label><input type="radio" name="q1" value="0" required> Mars</label>
+                <label><input type="radio" name="q1" value="1" required> Jupiter</label>
+                <label><input type="radio" name="q1" value="2" required> Saturn</label>
+            </fieldset>
+            <fieldset>
+                <legend>2. Která planeta je nejblíže Slunci?</legend>
+                <label><input type="radio" name="q2" value="0" required> Merkur</label>
+                <label><input type="radio" name="q2" value="1" required> Země</label>
+                <label><input type="radio" name="q2" value="2" required> Venuše</label>
+            </fieldset>
+            <fieldset>
+                <legend>3. V jakém roce přistálo Apollo 11 na Měsíci?</legend>
+                <label><input type="radio" name="q3" value="0" required> 1957</label>
+                <label><input type="radio" name="q3" value="1" required> 1977</label>
+                <label><input type="radio" name="q3" value="2" required> 1969</label>
+            </fieldset>
+            <fieldset>
+                <legend>4. Kolik planet má sluneční soustava?</legend>
+                <label><input type="radio" name="q4" value="0" required> 7</label>
+                <label><input type="radio" name="q4" value="1" required> 8</label>
+                <label><input type="radio" name="q4" value="2" required> 9</label>
+            </fieldset>
+            <fieldset>
+                <legend>5. Která planeta je známá výraznými prstenci?</legend>
+                <label><input type="radio" name="q5" value="0" required> Saturn</label>
+                <label><input type="radio" name="q5" value="1" required> Merkur</label>
+                <label><input type="radio" name="q5" value="2" required> Země</label>
+            </fieldset>
+            <button class="button" type="submit">Vyhodnotit</button>
+            <button class="button" type="reset">Zkusit znovu</button>
+        </form>
+        <p id="quiz-result" aria-live="polite"></p>
+        <a href="planets.html">Zopakovat si informace o planetách</a>
+    </main>
+    <footer>
+        <p>Space Explorer | Školní projekt 2026</p>
+    </footer>
+    <script src="quiz.js"></script>
+</body>
+</html>

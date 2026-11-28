@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vesmírné mise | Space Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="planet-detail.css">
+    <link rel="stylesheet" href="mission-detail.css">
+</head>
+<body class="planet-page mission-page">
+    <header>
+        <h1>SPACE EXPLORER</h1>
+        <nav>
+            <a href="index.html">Úvod</a>
+            <a href="planets.html">Planety</a>
+            <a href="missions.html" class="active" aria-current="page">Vesmírné mise</a>
+            <a href="facts.html">Zajímavosti</a>
+            <a href="quiz.html">Kvíz</a>
+            <a href="game.html">Minihra</a>
+            <a href="links.html">Zdroje</a>
+       
+        </nav>
+    </header>
+    <section class="planet-hero">
+        <div class="planet-hero-text">
+            <p class="planet-label">HISTORIE KOSMONAUTIKY</p>
+            <h2>Vesmírné mise</h2>
+            <p>Od první družice přes přistání na Měsíci až po dalekohledy, které zkoumají nejvzdálenější galaxie.</p>
+            <a class="button" href="#prehled">Prozkoumat mise ↓</a>
+        </div>
+        <div class="planet-visual">
+            <img class="mission-illustration" src="images/apollo11.jpg" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/d/d6/Apollo_11_lunar_module.jpg';" alt="Lunární modul Eagle při návratu z Měsíce, 1969">
+        </div>
+    </section>
+    <main>
+        <section class="planet-story">
+            <h2>Jak se lidé dostali do vesmíru</h2>
+            <p>První úspěšné lety družic v 50. letech 20. století ukázaly, že je možné dopravit přístroje mimo zemskou atmosféru. Následovaly pilotované lety a výpravy k Měsíci. Další rozvoj elektroniky a komunikačních systémů umožnil vysílat robotické sondy k planetám a budovat observatoře i laboratoře mimo Zemi.</p>
+            <p>Tento přehled představuje sedm důležitých milníků. U každého najdeš samostatnou stránku s historií, technickými informacemi a zdroji.</p>
+        </section>
+        <section id="prehled">
+            <h2>Přehled vesmírných misí</h2>
+            <div class="mission-grid">
+            <article class="mission-card">
+                <a href="sputnik.html"><img src="images/sputnik.jpg" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/7/7d/Sputnik1MoFS.JPG';" alt="Fotografie muzejní repliky Sputniku 1 v Seattlu" loading="lazy"></a>
+                <div class="mission-card-text">
+                    <p class="planet-label">1957</p>
+                    <h3>Sputnik 1</h3>
+                    <p>První umělá družice Země a začátek kosmické éry.</p>
+                    <a class="button" href="sputnik.html">Více informací →</a>
+                </div>
+            </article>
+            <article class="mission-card">
+                <a href="vostok.html"><img src="images/vostok.jpg" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/1/17/Vostok-1_Spacecraft_01.jpg';" alt="Fotografie muzejní repliky Vostoku 1 v Kaluze" loading="lazy"></a>
+                <div class="mission-card-text">
+                    <p class="planet-label">1961</p>
+                    <h3>Vostok 1</h3>
+                    <p>První let člověka na oběžnou dráhu Země.</p>
+                    <a class="button" href="vostok.html">Více informací →</a>
+                </div>
+            </article>
+            <article class="mission-card">
+                <a href="apollo11.html"><img src="images/apollo11.jpg" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/d/d6/Apollo_11_lunar_module.jpg';" alt="Lunární modul Eagle při návratu z Měsíce, 1969" loading="lazy"></a>
+                <div class="mission-card-text">
+                    <p class="planet-label">1969</p>
+                    <h3>Apollo 11</h3>
+                    <p>První přistání lidí na povrchu Měsíce.</p>
+                    <a class="button" href="apollo11.html">Více informací →</a>
+                </div>
+            </article>
+            <article class="mission-card">
+                <a href="voyager.html"><img src="images/voyager.jpg" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/d/d2/Voyager.jpg';" alt="Archivní fotografie jedné ze sond Voyager" loading="lazy"></a>
+                <div class="mission-card-text">
+                    <p class="planet-label">1977</p>
+                    <h3>Voyager 1 a 2</h3>
+                    <p>Dvojice sond, která prozkoumala vzdálené planety.</p>
+                    <a class="button" href="voyager.html">Více informací →</a>
+                </div>
+            </article>
+            <article class="mission-card">
+                <a href="hubble.html"><img src="images/hubble.jpg" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/d/d2/HST-2009-01a.jpg';" alt="Hubbleův teleskop po odpojení od Atlantis, 2009" loading="lazy"></a>
+                <div class="mission-card-text">
+                    <p class="planet-label">1990</p>
+                    <h3>Hubbleův teleskop</h3>
+                    <p>Vesmírná observatoř, která změnila astronomii.</p>
+                    <a class="button" href="hubble.html">Více informací →</a>
+                </div>
+            </article>
+            <article class="mission-card">
+                <a href="iss.html"><img src="images/iss.jpg" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/c/cd/STS_135_ISS_From_Atlantis.jpg';" alt="ISS při odletu raketoplánu Atlantis, 2011" loading="lazy"></a>
+                <div class="mission-card-text">
+                    <p class="planet-label">1998</p>
+                    <h3>Mezinárodní vesmírná stanice</h3>
+                    <p>Laboratoř na oběžné dráze a projekt mezinárodní spolupráce.</p>
+                    <a class="button" href="iss.html">Více informací →</a>
+                </div>
+            </article>
+            <article class="mission-card">
+                <a href="webb.html"><img src="images/webb.jpg" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/0/02/Webb_Space_Telescope.jpg';" alt="Zrcadlo teleskopu Jamese Webba při pozemních testech, 2017" loading="lazy"></a>
+                <div class="mission-card-text">
+                    <p class="planet-label">2021</p>
+                    <h3>Teleskop Jamese Webba</h3>
+                    <p>Infračervený dalekohled určený k průzkumu raného vesmíru.</p>
+                    <a class="button" href="webb.html">Více informací →</a>
+                </div>
+            </article>
+            </div>
+            <p class="photo-note">Fotografie pocházejí z NASA a Wikimedia Commons. Sputnik a Vostok jsou muzejní repliky. Autoři a licence jsou uvedeni níže.</p>
+        </section>
+        <section class="planet-story">
+            <h2>Další informace</h2>
+            <p>Vědecké projekty a fotografie najdeš na <a href="https://science.nasa.gov/" target="_blank" rel="noopener noreferrer">NASA Science</a> a na webu <a href="https://www.esa.int/" target="_blank" rel="noopener noreferrer">ESA</a>. Znalosti si můžeš ověřit v našem <a href="quiz.html">vesmírném kvízu</a>.</p>
+        </section>
+
+        <section class="planet-story" id="fotografie">
+            <h2>Zdroje fotografií</h2>
+            <ul>
+                <li>Fotografie muzejní repliky Sputniku 1 v Seattlu. Foto: Ciar · <a href="https://commons.wikimedia.org/wiki/File:Sputnik1MoFS.JPG" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>.</li>
+                <li>Fotografie muzejní repliky Vostoku 1 v Kaluze. Foto: Stolbovsky · <a href="https://commons.wikimedia.org/wiki/File:Vostok-1_Spacecraft_01.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.</li>
+                <li>Lunární modul Eagle při návratu z Měsíce, 1969. Foto: NASA / Michael Collins · <a href="https://commons.wikimedia.org/wiki/File:Apollo_11_lunar_module.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · Public domain (USA).</li>
+                <li>Archivní fotografie jedné ze sond Voyager. Foto: NASA · <a href="https://commons.wikimedia.org/wiki/File:Voyager.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · Public domain (USA).</li>
+                <li>Hubbleův teleskop po odpojení od Atlantis, 2009. Foto: NASA / posádka STS-125 · <a href="https://commons.wikimedia.org/wiki/File:HST-2009-01a.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · Public domain (USA).</li>
+                <li>ISS při odletu raketoplánu Atlantis, 2011. Foto: NASA / posádka STS-135 · <a href="https://commons.wikimedia.org/wiki/File:STS_135_ISS_From_Atlantis.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · Public domain (USA).</li>
+                <li>Zrcadlo teleskopu Jamese Webba při pozemních testech, 2017. Foto: NASA / Chris Gunn · <a href="https://commons.wikimedia.org/wiki/File:Webb_Space_Telescope.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · Public domain (USA).</li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>Space Explorer | Školní projekt 2026</p>
+    </footer>
+</body>
+</html>

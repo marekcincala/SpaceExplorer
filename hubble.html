@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hubbleův teleskop | Space Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="planet-detail.css">
+    <link rel="stylesheet" href="mission-detail.css">
+</head>
+<body class="planet-page mission-page">
+    <header>
+        <h1>SPACE EXPLORER</h1>
+        <nav>
+            <a href="index.html">Úvod</a>
+            <a href="planets.html">Planety</a>
+            <a href="missions.html" class="active" aria-current="page">Vesmírné mise</a>
+            <a href="facts.html">Zajímavosti</a>
+            <a href="quiz.html">Kvíz</a>
+            <a href="game.html">Minihra</a>
+            <a href="links.html">Zdroje</a>
+       
+        </nav>
+    </header>
+    <nav class="planet-nav" aria-label="Navigace mise">
+        <a href="missions.html">← Všechny mise</a>
+        <a href="#udaje">Základní údaje</a>
+        <a href="#historie">Historie</a>
+        <a href="#prubeh">Průběh a technika</a>
+        <a href="#vyznam">Význam</a>
+        <a href="#zdroje">Zdroje</a>
+    </nav>
+    <section class="planet-hero">
+        <div class="planet-hero-text">
+            <p class="planet-label">VESMÍRNÉ MISE / 1990</p>
+            <h2>Hubbleův teleskop</h2>
+            <p>Vesmírná observatoř, která změnila astronomii.</p>
+            <a class="button" href="#udaje">Prozkoumat misi ↓</a>
+        </div>
+        <div class="planet-visual">
+            <img class="mission-illustration" src="images/hubble.jpg" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/d/d2/HST-2009-01a.jpg';" alt="Hubbleův teleskop po odpojení od Atlantis, 2009">
+        </div>
+    </section>
+    <main>
+        <p class="photo-note">Hubbleův teleskop po odpojení od Atlantis, 2009. Foto: NASA / posádka STS-125 · <a href="https://commons.wikimedia.org/wiki/File:HST-2009-01a.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · Public domain (USA).</p>
+        <section id="udaje">
+            <h2>Základní údaje</h2>
+            <div class="planet-facts">
+                <div><small>Start</small><strong>24. 4. 1990</strong></div>
+                <div><small>Zrcadlo</small><strong>2,4 m</strong></div>
+                <div><small>Agentury</small><strong>NASA a ESA</strong></div>
+                <div><small>Umístění</small><strong>Oběžná dráha Země</strong></div>
+            </div>
+        </section>
+        <section class="planet-story" id="historie">
+            <h2>Historie a cíl projektu</h2>
+            <p>Pozemní dalekohledy musí pozorovat vesmír přes atmosféru, která ovlivňuje kvalitu obrazu a pohlcuje některé druhy záření. Hubbleův teleskop byl proto umístěn na oběžnou dráhu. Zkoumá vesmír především ve viditelné, ultrafialové a části infračervené oblasti spektra.</p>
+        </section>
+        <section class="planet-story" id="prubeh">
+            <h2>Průběh a technické řešení</h2>
+            <p>Dalekohled využívá soustavu zrcadel, která soustředí světlo na vědecké přístroje. Po vypuštění se zjistila chyba ve tvaru hlavního zrcadla, která snižovala ostrost obrazu. Astronauti při servisní misi v roce 1993 instalovali korekční optiku. Při dalších návštěvách byly vyměněny či modernizovány některé přístroje.</p>
+        </section>
+        <section class="planet-story" id="vyznam">
+            <h2>Význam pro průzkum vesmíru</h2>
+            <p>Hubble umožnil pozorovat vzdálené galaxie, oblasti vzniku hvězd i planety sluneční soustavy. Jeho hluboké snímky ukazují velké množství galaxií na zdánlivě prázdných částech oblohy. Pozorování přispěla také ke zpřesnění poznatků o rozpínání vesmíru.</p>
+            
+        </section>
+        <section class="planet-story" id="zdroje">
+            <h2>Zdroje a fotografie</h2>
+            <p>Informace jsou shrnuty vlastními slovy. Na uvedených stránkách najdeš další podrobnosti a obrazový materiál.</p>
+            <ul>
+                <li><a href="https://science.nasa.gov/mission/hubble/" target="_blank" rel="noopener noreferrer">NASA – Hubble ↗</a></li>
+                <li><a href="https://science.nasa.gov/mission/hubble/observatory/design/" target="_blank" rel="noopener noreferrer">NASA – konstrukce teleskopu ↗</a></li>
+                <li><a href="https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-1/" target="_blank" rel="noopener noreferrer">NASA – první servisní mise ↗</a></li>
+            </ul>
+        </section>
+        <div class="planet-pagination">
+            <a class="button" href="voyager.html">← Voyager 1 a 2</a>
+            <a class="button" href="iss.html">Mezinárodní vesmírná stanice →</a>
+        </div>
+    </main>
+    <footer>
+        <p>Space Explorer | Školní projekt 2026</p>
+    </footer>
+</body>
+</html>

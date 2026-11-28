@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sputnik 1 | Space Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="planet-detail.css">
+    <link rel="stylesheet" href="mission-detail.css">
+</head>
+<body class="planet-page mission-page">
+    <header>
+        <h1>SPACE EXPLORER</h1>
+        <nav>
+            <a href="index.html">Úvod</a>
+            <a href="planets.html">Planety</a>
+            <a href="missions.html" class="active" aria-current="page">Vesmírné mise</a>
+            <a href="facts.html">Zajímavosti</a>
+            <a href="quiz.html">Kvíz</a>
+            <a href="game.html">Minihra</a>
+            <a href="links.html">Zdroje</a>
+       
+        </nav>
+    </header>
+    <nav class="planet-nav" aria-label="Navigace mise">
+        <a href="missions.html">← Všechny mise</a>
+        <a href="#udaje">Základní údaje</a>
+        <a href="#historie">Historie</a>
+        <a href="#prubeh">Průběh a technika</a>
+        <a href="#vyznam">Význam</a>
+        <a href="#zdroje">Zdroje</a>
+    </nav>
+    <section class="planet-hero">
+        <div class="planet-hero-text">
+            <p class="planet-label">VESMÍRNÉ MISE / 1957</p>
+            <h2>Sputnik 1</h2>
+            <p>První umělá družice Země a začátek kosmické éry.</p>
+            <a class="button" href="#udaje">Prozkoumat misi ↓</a>
+        </div>
+        <div class="planet-visual">
+            <img class="mission-illustration" src="images/sputnik.jpg" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/7/7d/Sputnik1MoFS.JPG';" alt="Fotografie muzejní repliky Sputniku 1 v Seattlu">
+        </div>
+    </section>
+    <main>
+        <p class="photo-note">Fotografie muzejní repliky Sputniku 1 v Seattlu. Foto: Ciar · <a href="https://commons.wikimedia.org/wiki/File:Sputnik1MoFS.JPG" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>.</p>
+        <section id="udaje">
+            <h2>Základní údaje</h2>
+            <div class="planet-facts">
+                <div><small>Start</small><strong>4. 10. 1957</strong></div>
+                <div><small>Stát</small><strong>SSSR</strong></div>
+                <div><small>Hmotnost</small><strong>83,6 kg</strong></div>
+                <div><small>Průměr</small><strong>58 cm</strong></div>
+            </div>
+        </section>
+        <section class="planet-story" id="historie">
+            <h2>Historie a cíl projektu</h2>
+            <p>V padesátých letech se USA a Sovětský svaz snažily vyvinout rakety schopné dopravit náklad na oběžnou dráhu. Sputnik byl jednoduchou družicí, která měla prokázat, že takový let je možný. Její vypuštění překvapilo svět a urychlilo soupeření obou zemí v kosmonautice.</p>
+        </section>
+        <section class="planet-story" id="prubeh">
+            <h2>Průběh a technické řešení</h2>
+            <p>Družice měla podobu kovové koule se čtyřmi anténami. Z paluby vysílala pravidelné rádiové impulzy, které bylo možné zachytit i na Zemi. Vysílače pracovaly přibližně tři týdny, než se vybily baterie. Družice zůstala na oběžné dráze do 4. ledna 1958, kdy zanikla v atmosféře.</p>
+        </section>
+        <section class="planet-story" id="vyznam">
+            <h2>Význam pro průzkum vesmíru</h2>
+            <p>Sputnik ukázal, že člověk dokáže vytvořit umělou družici a sledovat ji ze Země. Pozorování její dráhy pomohlo studovat horní vrstvy atmosféry. Jeho úspěch se stal důležitým impulzem pro další vesmírné programy.</p>
+            <p>Související stránka: <a href="earth.html">Země</a>.</p>
+        </section>
+        <section class="planet-story" id="zdroje">
+            <h2>Zdroje a fotografie</h2>
+            <p>Informace jsou shrnuty vlastními slovy. Na uvedených stránkách najdeš další podrobnosti a obrazový materiál.</p>
+            <ul>
+                <li><a href="https://en.wikipedia.org/wiki/Sputnik_1" target="_blank" rel="noopener noreferrer">Wikipedie – Sputnik 1 ↗</a></li>
+            </ul>
+        </section>
+        <div class="planet-pagination">
+            <a class="button" href="missions.html">← Všechny mise</a>
+            <a class="button" href="vostok.html">Vostok 1 →</a>
+        </div>
+    </main>
+    <footer>
+        <p>Space Explorer | Školní projekt 2026</p>
+    </footer>
+</body>
+</html>

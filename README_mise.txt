@@ -1,0 +1,1 @@
+Rozbalte obsah do stávající složky SpaceExplorer. Nahraďte missions.html, přidejte sedm podstránek, mission-detail.css a složku mission-images. Přiložený planet-detail.css je shodný s předchozím balíčkem planet; pokud jste si jej upravili, ponechte vlastní. Ostatní soubory včetně hry nejsou v tomto balíčku měněny.

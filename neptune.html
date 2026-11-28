@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neptun | Space Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="planet-detail.css">
+</head>
+<body class="planet-page">
+<header>
+<h1>SPACE EXPLORER</h1>
+<nav>
+<a href="index.html">Úvod</a>
+<a aria-current="page" class="active" href="planets.html">Planety</a>
+<a href="missions.html">Vesmírné mise</a>
+<a href="facts.html">Zajímavosti</a>
+<a href="quiz.html">Kvíz</a>
+<a href="game.html">Minihra</a>
+<a href="links.html">Zdroje</a>
+</nav>
+</header>
+    <nav class="planet-nav" aria-label="Navigace planety">
+        <a href="planets.html">← Všechny planety</a>
+        <a href="#udaje">Základní údaje</a>
+        <a href="#vlastnosti">Vlastnosti</a>
+        <a href="#zajimavosti">Zajímavosti</a>
+        <a href="#vyzkum">Výzkum</a>
+    </nav>
+    <section class="planet-hero">
+        <div class="planet-hero-text">
+            <p class="planet-label">SLUNEČNÍ SOUSTAVA / 08</p>
+            <h2>Neptun</h2>
+            <p>Osmá a nejvzdálenější planeta od Slunce. Chladný svět s mimořádně rychlými větry.</p>
+            <a class="button" href="#udaje">Prozkoumat planetu ↓</a>
+        </div>
+        <div class="planet-visual">
+            <div class="planet-icon neptune" aria-hidden="true"></div>
+            <img class="planet-photo wide-photo" src="https://science.nasa.gov/wp-content/uploads/2023/06/neptune-pia01492-1920x640-2-jpg.webp?w=1536" alt="Neptun – snímek z NASA Science" onerror="this.hidden = true">
+        </div>
+    </section>
+    <main>
+        <p class="photo-note">Online snímek: <a href="https://science.nasa.gov/neptune/" target="_blank" rel="noopener noreferrer">NASA/JPL-Caltech</a>. Bez připojení se zobrazí CSS ilustrace.</p>
+        <section id="udaje">
+            <h2>Základní údaje</h2>
+            <div class="planet-facts">
+                <div><small>Typ planety</small><strong>Ledový obr</strong></div>
+                <div><small>Střední průměr</small><strong>49 244 km</strong></div>
+                <div><small>Vzdálenost od Slunce</small><strong>4 495 mil. km</strong></div>
+                <div><small>Doba oběhu</small><strong>165 let</strong></div>
+            </div>
+        </section>
+        <section class="planet-story" id="vlastnosti">
+            <h2>Vlastnosti planety</h2>
+            <p>Neptun je ledový obr bez pevného povrchu vhodného k přistání. V jeho atmosféře se nachází vodík, helium a metan. Silné větry a bouře vytvářejí proměnlivé oblačné útvary.</p>
+        </section>
+        <section class="planet-story" id="zajimavosti">
+            <h2>Zajímavosti</h2>
+            <p>Největší měsíc Triton obíhá opačným směrem, než se planeta otáčí. Neptun má také slabé prstence.</p>
+        </section>
+        <section class="planet-story" id="vyzkum">
+            <h2>Historie a výzkum</h2>
+            <p>Neptun byl identifikován v roce 1846 na základě matematických předpovědí. V roce 1989 kolem něj proletěla sonda Voyager 2 a poskytla první detailní snímky.</p>
+            <a href="missions.html">Další vesmírné mise →</a>
+        </section>
+        <section class="planet-story">
+            <h2>Zdroje</h2>
+            <p>Podrobnější informace a fotografie najdeš na <a href="https://science.nasa.gov/neptune/" target="_blank" rel="noopener noreferrer">NASA Science – Neptun ↗</a>. Číselné hodnoty jsou přibližné.</p>
+        </section>
+        <div class="planet-pagination">
+            <a class="button" href="uranus.html">← Uran</a>
+            <a class="button" href="planets.html">Přehled planet →</a>
+        </div>
+    </main>
+    <footer><p>Space Explorer | Školní projekt 2026</p></footer>
+</body>
+</html>

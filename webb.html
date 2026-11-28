@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teleskop Jamese Webba | Space Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="planet-detail.css">
+    <link rel="stylesheet" href="mission-detail.css">
+</head>
+<body class="planet-page mission-page">
+    <header>
+        <h1>SPACE EXPLORER</h1>
+        <nav>
+            <a href="index.html">Úvod</a>
+            <a href="planets.html">Planety</a>
+            <a href="missions.html" class="active" aria-current="page">Vesmírné mise</a>
+            <a href="facts.html">Zajímavosti</a>
+            <a href="quiz.html">Kvíz</a>
+            <a href="game.html">Minihra</a>
+            <a href="links.html">Zdroje</a>
+       
+        </nav>
+    </header>
+    <nav class="planet-nav" aria-label="Navigace mise">
+        <a href="missions.html">← Všechny mise</a>
+        <a href="#udaje">Základní údaje</a>
+        <a href="#historie">Historie</a>
+        <a href="#prubeh">Průběh a technika</a>
+        <a href="#vyznam">Význam</a>
+        <a href="#zdroje">Zdroje</a>
+    </nav>
+    <section class="planet-hero">
+        <div class="planet-hero-text">
+            <p class="planet-label">VESMÍRNÉ MISE / 2021</p>
+            <h2>Teleskop Jamese Webba</h2>
+            <p>Infračervený dalekohled určený k průzkumu raného vesmíru.</p>
+            <a class="button" href="#udaje">Prozkoumat misi ↓</a>
+        </div>
+        <div class="planet-visual">
+            <img class="mission-illustration" src="images/webb.jpg" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/0/02/Webb_Space_Telescope.jpg';" alt="Zrcadlo teleskopu Jamese Webba při pozemních testech, 2017">
+        </div>
+    </section>
+    <main>
+        <p class="photo-note">Zrcadlo teleskopu Jamese Webba při pozemních testech, 2017. Foto: NASA / Chris Gunn · <a href="https://commons.wikimedia.org/wiki/File:Webb_Space_Telescope.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · Public domain (USA).</p>
+        <section id="udaje">
+            <h2>Základní údaje</h2>
+            <div class="planet-facts">
+                <div><small>Start</small><strong>25. 12. 2021</strong></div>
+                <div><small>Zrcadlo</small><strong>6,5 m</strong></div>
+                <div><small>Agentury</small><strong>NASA, ESA, CSA</strong></div>
+                <div><small>Oblast</small><strong>Okolí bodu L2</strong></div>
+            </div>
+        </section>
+        <section class="planet-story" id="historie">
+            <h2>Historie a cíl projektu</h2>
+            <p>Teleskop Jamese Webba (JWST) vznikl jako vědecký nástupce Hubbleova teleskopu, nikoliv jako jeho přímá náhrada. Je optimalizován pro infračervené záření, které umožňuje sledovat chladnější objekty, oblasti skryté prachem a světlo velmi vzdálených galaxií.</p>
+        </section>
+        <section class="planet-story" id="prubeh">
+            <h2>Průběh a technické řešení</h2>
+            <p>Hlavní zrcadlo tvoří 18 šestiúhelníkových segmentů. Kvůli velikosti musel být teleskop při startu složený a po vypuštění se rozložil. Sluneční štít chrání optiku před teplem. Webb se pohybuje v okolí druhého Lagrangeova bodu soustavy Slunce–Země, přibližně 1,5 milionu kilometrů od Země.</p>
+        </section>
+        <section class="planet-story" id="vyznam">
+            <h2>Význam pro průzkum vesmíru</h2>
+            <p>Pomocí infračervených snímků a spekter mohou astronomové zkoumat vznik hvězd, vývoj galaxií nebo složení atmosfér exoplanet. Webb doplňuje pozorování jiných dalekohledů a pomáhá studovat období, kdy se ve vesmíru formovaly první galaxie.</p>
+            
+        </section>
+        <section class="planet-story" id="zdroje">
+            <h2>Zdroje a fotografie</h2>
+            <p>Informace jsou shrnuty vlastními slovy. Na uvedených stránkách najdeš další podrobnosti a obrazový materiál.</p>
+            <ul>
+                <li><a href="https://science.nasa.gov/mission/webb/" target="_blank" rel="noopener noreferrer">NASA – Webb ↗</a></li>
+                <li><a href="https://science.nasa.gov/mission/webb/science-overview/science-explainers/webb-project-history/" target="_blank" rel="noopener noreferrer">NASA – historie projektu ↗</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/James_Webb_Space_Telescope" target="_blank" rel="noopener noreferrer">Wikipedie – James Webb Space Telescope ↗</a></li>
+            </ul>
+        </section>
+        <div class="planet-pagination">
+            <a class="button" href="iss.html">← Mezinárodní vesmírná stanice</a>
+            <a class="button" href="missions.html">Všechny mise →</a>
+        </div>
+    </main>
+    <footer>
+        <p>Space Explorer | Školní projekt 2026</p>
+    </footer>
+</body>
+</html>

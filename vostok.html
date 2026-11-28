@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vostok 1 | Space Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="planet-detail.css">
+    <link rel="stylesheet" href="mission-detail.css">
+</head>
+<body class="planet-page mission-page">
+    <header>
+        <h1>SPACE EXPLORER</h1>
+        <nav>
+            <a href="index.html">Úvod</a>
+            <a href="planets.html">Planety</a>
+            <a href="missions.html" class="active" aria-current="page">Vesmírné mise</a>
+            <a href="facts.html">Zajímavosti</a>
+            <a href="quiz.html">Kvíz</a>
+            <a href="game.html">Minihra</a>
+            <a href="links.html">Zdroje</a>
+       
+        </nav>
+    </header>
+    <nav class="planet-nav" aria-label="Navigace mise">
+        <a href="missions.html">← Všechny mise</a>
+        <a href="#udaje">Základní údaje</a>
+        <a href="#historie">Historie</a>
+        <a href="#prubeh">Průběh a technika</a>
+        <a href="#vyznam">Význam</a>
+        <a href="#zdroje">Zdroje</a>
+    </nav>
+    <section class="planet-hero">
+        <div class="planet-hero-text">
+            <p class="planet-label">VESMÍRNÉ MISE / 1961</p>
+            <h2>Vostok 1</h2>
+            <p>První let člověka na oběžnou dráhu Země.</p>
+            <a class="button" href="#udaje">Prozkoumat misi ↓</a>
+        </div>
+        <div class="planet-visual">
+            <img class="mission-illustration" src="images/vostok.jpg" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/1/17/Vostok-1_Spacecraft_01.jpg';" alt="Fotografie muzejní repliky Vostoku 1 v Kaluze">
+        </div>
+    </section>
+    <main>
+        <p class="photo-note">Fotografie muzejní repliky Vostoku 1 v Kaluze. Foto: Stolbovsky · <a href="https://commons.wikimedia.org/wiki/File:Vostok-1_Spacecraft_01.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.</p>
+        <section id="udaje">
+            <h2>Základní údaje</h2>
+            <div class="planet-facts">
+                <div><small>Start</small><strong>12. 4. 1961</strong></div>
+                <div><small>Kosmonaut</small><strong>Jurij Gagarin</strong></div>
+                <div><small>Doba letu</small><strong>108 minut</strong></div>
+                <div><small>Počet obletů</small><strong>1</strong></div>
+            </div>
+        </section>
+        <section class="planet-story" id="historie">
+            <h2>Historie a cíl projektu</h2>
+            <p>Po úspěchu prvních družic se sovětský kosmický program zaměřil na dopravu člověka do vesmíru. Pro první pilotovanou misi byl vybrán Jurij Gagarin. Cílem bylo ověřit fungování kosmické lodi a zjistit, zda člověk zvládne pobyt ve stavu beztíže i návrat na Zemi.</p>
+        </section>
+        <section class="planet-story" id="prubeh">
+            <h2>Průběh a technické řešení</h2>
+            <p>Vostok 1 odstartoval z kosmodromu Bajkonur. Loď obletěla Zemi a následně vstoupila zpět do atmosféry. Let byl z velké části řízen automaticky. Při návratu se Gagarin katapultoval z kabiny a přistál samostatně pomocí padáku.</p>
+        </section>
+        <section class="planet-story" id="vyznam">
+            <h2>Význam pro průzkum vesmíru</h2>
+            <p>Úspěšný let potvrdil možnost pilotované kosmonautiky. Dnes se 12. duben připomíná jako významný den v historii letů do vesmíru. Vostok otevřel cestu k delším letům, výstupům do volného prostoru a později k vesmírným stanicím.</p>
+            
+        </section>
+        <section class="planet-story" id="zdroje">
+            <h2>Zdroje a fotografie</h2>
+            <p>Informace jsou shrnuty vlastními slovy. Na uvedených stránkách najdeš další podrobnosti a obrazový materiál.</p>
+            <ul>
+                <li><a href="https://en.wikipedia.org/wiki/Vostok_1" target="_blank" rel="noopener noreferrer">Wikipedie – Vostok 1 ↗</a></li>
+            </ul>
+        </section>
+        <div class="planet-pagination">
+            <a class="button" href="sputnik.html">← Sputnik 1</a>
+            <a class="button" href="apollo11.html">Apollo 11 →</a>
+        </div>
+    </main>
+    <footer>
+        <p>Space Explorer | Školní projekt 2026</p>
+    </footer>
+</body>
+</html>

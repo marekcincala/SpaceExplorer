@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+
+<html lang="cs">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Planety | Space Explorer</title>
+<link href="style.css" rel="stylesheet"/>
+<style>
+/* Fotografie v prehledu planet */
+.planet-thumbnail {
+    width: 140px;
+    height: 110px;
+    object-fit: contain;
+    background-color: #050608;
+    border: 1px solid #354151;
+    flex-shrink: 0;
+}
+@media (max-width: 550px) {
+    .planet-thumbnail { width: 85px; height: 85px; }
+    .planet.detail { gap: 12px; padding: 12px; }
+}
+</style></head>
+<body>
+<header>
+<h1>SPACE EXPLORER</h1>
+<nav>
+<a href="index.html">Úvod</a>
+<a aria-current="page" class="active" href="planets.html">Planety</a>
+<a href="missions.html">Vesmírné mise</a>
+<a href="facts.html">Zajímavosti</a>
+<a href="quiz.html">Kvíz</a>
+<a href="game.html">Minihra</a>
+<a href="links.html">Zdroje</a>
+</nav>
+</header>
+<main>
+<h2>Planety sluneční soustavy</h2>
+<p>Sluneční soustava vznikla přibližně před 4,6 miliardy let. Jejím hlavním tělesem je Slunce, kolem kterého obíhá osm planet. Planety se od sebe liší velikostí, složením, teplotou i dobou oběhu. První čtyři jsou kamenné, Jupiter a Saturn jsou plynní obři a Uran s Neptunem patří mezi ledové obry.</p>
+<section>
+<h2>Porovnání planet</h2>
+<div class="table-wrap">
+<table>
+<caption>Přibližné hodnoty parametrů planet</caption>
+<thead><tr><th>Planeta</th><th>Typ</th><th>Střední průměr [km]</th><th>Vzdálenost od Slunce [mil. km]</th><th>Doba oběhu</th></tr></thead>
+<tbody>
+<tr><td><a href="mercury.html">Merkur</a></td><td>Kamenná</td><td>4 879</td><td>58</td><td>88 dní</td></tr>
+<tr><td><a href="venus.html">Venuše</a></td><td>Kamenná</td><td>12 104</td><td>108</td><td>225 dní</td></tr>
+<tr><td><a href="earth.html">Země</a></td><td>Kamenná</td><td>12 742</td><td>150</td><td>365 dní</td></tr>
+<tr><td><a href="mars.html">Mars</a></td><td>Kamenná</td><td>6 779</td><td>228</td><td>687 dní</td></tr>
+<tr><td><a href="jupiter.html">Jupiter</a></td><td>Plynný obr</td><td>139 820</td><td>779</td><td>11,9 roku</td></tr>
+<tr><td><a href="saturn.html">Saturn</a></td><td>Plynný obr</td><td>116 460</td><td>1 434</td><td>29,4 roku</td></tr>
+<tr><td><a href="uranus.html">Uran</a></td><td>Ledový obr</td><td>50 724</td><td>2 871</td><td>84 let</td></tr>
+<tr><td><a href="neptune.html">Neptun</a></td><td>Ledový obr</td><td>49 244</td><td>4 495</td><td>165 let</td></tr>
+</tbody>
+</table>
+</div>
+<p class="small-note">Hodnoty v tabulce jsou zaokrouhlené. Vzdálenosti od Slunce představují přibližné střední vzdálenosti. Zdroj: <a href="https://science.nasa.gov/solar-system/planets/" rel="noopener noreferrer" target="_blank">NASA – Planety ↗</a>.</p>
+</section>
+<section>
+<h2>Jednotlivé planety</h2>
+<article class="planet detail" id="mercury">
+<img alt="Merkur – snímek planety" class="planet-thumbnail" height="110" loading="lazy" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/4/4a/Mercury_in_true_color.jpg';" src="images/mercury.jpg" width="140"/>
+<div><h3>Merkur</h3><p>Nejmenší planeta sluneční soustavy a nejbližší planeta ke Slunci.</p>
+<a class="button" href="mercury.html">Více informací →</a></div>
+</article>
+<article class="planet detail" id="venus">
+<img alt="Venuše – snímek planety" class="planet-thumbnail" height="110" loading="lazy" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/0/08/Venus_from_Mariner_10.jpg';" src="images/venus.jpg" width="140"/>
+<div><h3>Venuše</h3><p>Druhá planeta od Slunce, ukrytá pod hustou vrstvou oblaků.</p>
+<a class="button" href="venus.html">Více informací →</a></div>
+</article>
+<article class="planet detail" id="earth">
+<img alt="Země – snímek planety" class="planet-thumbnail" height="110" loading="lazy" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/7/78/The_Blue_Marble.jpg';" src="images/earth.jpg" width="140"/>
+<div><h3>Země</h3><p>Naše domovská planeta a jediné dosud známé místo s životem.</p>
+<a class="button" href="earth.html">Více informací →</a></div>
+</article>
+<article class="planet detail" id="mars">
+<img alt="Mars – snímek planety" class="planet-thumbnail" height="110" loading="lazy" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/7/76/Mars_Hubble.jpg';" src="images/mars.jpg" width="140"/>
+<div><h3>Mars</h3><p>Červená planeta, na jejímž povrchu pracují robotická vozítka.</p>
+<a class="button" href="mars.html">Více informací →</a></div>
+</article>
+<article class="planet detail" id="jupiter">
+<img alt="Jupiter – snímek planety" class="planet-thumbnail" height="110" loading="lazy" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/7/75/Portrait_of_Jupiter_from_Cassini.jpg';" src="images/jupiter.jpg" width="140"/>
+<div><h3>Jupiter</h3><p>Největší planeta sluneční soustavy s výraznými pásy oblaků.</p>
+<a class="button" href="jupiter.html">Více informací →</a></div>
+</article>
+<article class="planet detail" id="saturn">
+<img alt="Saturn – snímek planety" class="planet-thumbnail" height="110" loading="lazy" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/e/ea/8423_20181_1saturn2016.jpg';" src="images/saturn.jpg" width="140"/>
+<div><h3>Saturn</h3><p>Druhá největší planeta, známá především svou soustavou prstenců.</p>
+<a class="button" href="saturn.html">Více informací →</a></div>
+</article>
+<article class="planet detail" id="uranus">
+<img alt="Uran – snímek planety" class="planet-thumbnail" height="110" loading="lazy" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/9/92/Uranus_from_Voyager_2_%281986%29.jpg';" src="images/uranus.jpg" width="140"/>
+<div><h3>Uran</h3><p>Sedmá planeta od Slunce, která se otáčí téměř na boku.</p>
+<a class="button" href="uranus.html">Více informací →</a></div>
+</article>
+<article class="planet detail" id="neptune">
+<img alt="Neptun – snímek planety" class="planet-thumbnail" height="110" loading="lazy" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/0/06/Neptune.jpg';" src="images/neptune.jpg" width="140"/>
+<div><h3>Neptun</h3><p>Osmá a nejvzdálenější planeta od Slunce. Chladný svět s mimořádně rychlými větry.</p>
+<a class="button" href="neptune.html">Více informací →</a></div>
+</article>
+<p class="small-note">Snímky planet pocházejí z NASA a Wikimedia Commons. <a href="links.html#fotografie-prehled-planet">Autoři a zdroje fotografií</a>.</p>
+</section>
+<section class="content-box">
+<h2>Další objekty</h2>
+<p>Slunce je hvězda uprostřed soustavy. Vedle planet v ní najdeme měsíce, komety, asteroidy a trpasličí planety, například Pluto a Ceres.</p>
+<p>Asteroidy jsou převážně kamenná nebo kovová tělesa. Hlavní pás asteroidů se nachází mezi Marsem a Jupiterem. Komety obsahují také led a při přiblížení ke Slunci mohou vytvořit výrazný ohon. Pluto a Ceres patří mezi trpasličí planety.</p>
+<a href="game.html">Vyzkoušej si minihru s asteroidy</a>
+</section>
+</main>
+<footer>
+<p>Space Explorer | Školní projekt 2026</p>
+</footer>
+</body>
+</html>

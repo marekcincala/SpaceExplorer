@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jupiter | Space Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="planet-detail.css">
+</head>
+<body class="planet-page">
+<header>
+<h1>SPACE EXPLORER</h1>
+<nav>
+<a href="index.html">Úvod</a>
+<a aria-current="page" class="active" href="planets.html">Planety</a>
+<a href="missions.html">Vesmírné mise</a>
+<a href="facts.html">Zajímavosti</a>
+<a href="quiz.html">Kvíz</a>
+<a href="game.html">Minihra</a>
+<a href="links.html">Zdroje</a>
+</nav>
+</header>
+    <nav class="planet-nav" aria-label="Navigace planety">
+        <a href="planets.html">← Všechny planety</a>
+        <a href="#udaje">Základní údaje</a>
+        <a href="#vlastnosti">Vlastnosti</a>
+        <a href="#zajimavosti">Zajímavosti</a>
+        <a href="#vyzkum">Výzkum</a>
+    </nav>
+    <section class="planet-hero">
+        <div class="planet-hero-text">
+            <p class="planet-label">SLUNEČNÍ SOUSTAVA / 05</p>
+            <h2>Jupiter</h2>
+            <p>Největší planeta sluneční soustavy s výraznými pásy oblaků.</p>
+            <a class="button" href="#udaje">Prozkoumat planetu ↓</a>
+        </div>
+        <div class="planet-visual">
+            <div class="planet-icon jupiter" aria-hidden="true"></div>
+            <img class="planet-photo " src="https://science.nasa.gov/wp-content/uploads/2024/03/jupiter-marble-pia22946.jpg?w=1536" alt="Jupiter – snímek z NASA Science" onerror="this.hidden = true">
+        </div>
+    </section>
+    <main>
+        <p class="photo-note">Online snímek: <a href="https://science.nasa.gov/jupiter/" target="_blank" rel="noopener noreferrer">NASA/JPL-Caltech/SwRI/MSSS; Kevin M. Gill</a>. Bez připojení se zobrazí CSS ilustrace.</p>
+        <section id="udaje">
+            <h2>Základní údaje</h2>
+            <div class="planet-facts">
+                <div><small>Typ planety</small><strong>Plynný obr</strong></div>
+                <div><small>Střední průměr</small><strong>139 820 km</strong></div>
+                <div><small>Vzdálenost od Slunce</small><strong>779 mil. km</strong></div>
+                <div><small>Doba oběhu</small><strong>11,9 roku</strong></div>
+            </div>
+        </section>
+        <section class="planet-story" id="vlastnosti">
+            <h2>Vlastnosti planety</h2>
+            <p>Jupiter se skládá hlavně z vodíku a helia a nemá pevný povrch, na kterém by se dalo přistát. V atmosféře se vyskytuje Velká rudá skvrna, rozsáhlý bouřkový systém.</p>
+        </section>
+        <section class="planet-story" id="zajimavosti">
+            <h2>Zajímavosti</h2>
+            <p>Jedno otočení kolem osy trvá přibližně deset hodin. Mezi čtyři nejznámější měsíce patří Io, Europa, Ganymed a Callisto.</p>
+        </section>
+        <section class="planet-story" id="vyzkum">
+            <h2>Historie a výzkum</h2>
+            <p>Galileo Galilei pozoroval čtyři velké měsíce v roce 1610. Sonda Juno zkoumá atmosféru a vnitřní strukturu planety z oběžné dráhy.</p>
+            <a href="missions.html">Další vesmírné mise →</a>
+        </section>
+        <section class="planet-story">
+            <h2>Zdroje</h2>
+            <p>Podrobnější informace a fotografie najdeš na <a href="https://science.nasa.gov/jupiter/" target="_blank" rel="noopener noreferrer">NASA Science – Jupiter ↗</a>. Číselné hodnoty jsou přibližné.</p>
+        </section>
+        <div class="planet-pagination">
+            <a class="button" href="mars.html">← Mars</a>
+            <a class="button" href="saturn.html">Saturn →</a>
+        </div>
+    </main>
+    <footer><p>Space Explorer | Školní projekt 2026</p></footer>
+</body>
+</html>

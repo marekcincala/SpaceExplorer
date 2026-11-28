@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apollo 11 | Space Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="planet-detail.css">
+    <link rel="stylesheet" href="mission-detail.css">
+</head>
+<body class="planet-page mission-page">
+    <header>
+        <h1>SPACE EXPLORER</h1>
+        <nav>
+            <a href="index.html">Úvod</a>
+            <a href="planets.html">Planety</a>
+            <a href="missions.html" class="active" aria-current="page">Vesmírné mise</a>
+            <a href="facts.html">Zajímavosti</a>
+            <a href="quiz.html">Kvíz</a>
+            <a href="game.html">Minihra</a>
+            <a href="links.html">Zdroje</a>
+       
+        </nav>
+    </header>
+    <nav class="planet-nav" aria-label="Navigace mise">
+        <a href="missions.html">← Všechny mise</a>
+        <a href="#udaje">Základní údaje</a>
+        <a href="#historie">Historie</a>
+        <a href="#prubeh">Průběh a technika</a>
+        <a href="#vyznam">Význam</a>
+        <a href="#zdroje">Zdroje</a>
+    </nav>
+    <section class="planet-hero">
+        <div class="planet-hero-text">
+            <p class="planet-label">VESMÍRNÉ MISE / 1969</p>
+            <h2>Apollo 11</h2>
+            <p>První přistání lidí na povrchu Měsíce.</p>
+            <a class="button" href="#udaje">Prozkoumat misi ↓</a>
+        </div>
+        <div class="planet-visual">
+            <img class="mission-illustration" src="images/apollo11.jpg" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/d/d6/Apollo_11_lunar_module.jpg';" alt="Lunární modul Eagle při návratu z Měsíce, 1969">
+        </div>
+    </section>
+    <main>
+        <p class="photo-note">Lunární modul Eagle při návratu z Měsíce, 1969. Foto: NASA / Michael Collins · <a href="https://commons.wikimedia.org/wiki/File:Apollo_11_lunar_module.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · Public domain (USA).</p>
+        <section id="udaje">
+            <h2>Základní údaje</h2>
+            <div class="planet-facts">
+                <div><small>Start</small><strong>16. 7. 1969</strong></div>
+                <div><small>Přistání</small><strong>20. 7. 1969</strong></div>
+                <div><small>Posádka</small><strong>3 astronauti</strong></div>
+                <div><small>Návrat</small><strong>24. 7. 1969</strong></div>
+            </div>
+        </section>
+        <section class="planet-story" id="historie">
+            <h2>Historie a cíl projektu</h2>
+            <p>Program Apollo vznikl v USA s cílem dopravit člověka na Měsíc a bezpečně jej vrátit na Zemi. Před samotným přistáním proběhlo několik zkušebních letů, při kterých se ověřovaly motory, navigace, spojování modulů a další systémy. Apollo 11 bylo vyvrcholením této přípravy.</p>
+        </section>
+        <section class="planet-story" id="prubeh">
+            <h2>Průběh a technické řešení</h2>
+            <p>Raketa Saturn V vynesla posádku ve složení Neil Armstrong, Buzz Aldrin a Michael Collins. Po příletu k Měsíci se lunární modul Eagle oddělil od velitelského modulu Columbia. Armstrong a Aldrin přistáli v Moři klidu, zatímco Collins zůstal na oběžné dráze. Na povrchu astronauti pořizovali snímky, instalovali přístroje a odebírali vzorky hornin. Po návratu k velitelskému modulu odletěli zpět k Zemi.</p>
+        </section>
+        <section class="planet-story" id="vyznam">
+            <h2>Význam pro průzkum vesmíru</h2>
+            <p>Mise přinesla vzorky měsíčního materiálu a praktické zkušenosti s průzkumem jiného nebeského tělesa. Ukázala také, jak důležité jsou spolehlivé systémy, plánování a spolupráce rozsáhlého technického týmu. Na Apollo 11 navázaly další lunární expedice.</p>
+            
+        </section>
+        <section class="planet-story" id="zdroje">
+            <h2>Zdroje a fotografie</h2>
+            <p>Informace jsou shrnuty vlastními slovy. Na uvedených stránkách najdeš další podrobnosti a obrazový materiál.</p>
+            <ul>
+                <li><a href="https://www.nasa.gov/mission/apollo-11/" target="_blank" rel="noopener noreferrer">NASA – Apollo 11 ↗</a></li>
+                <li><a href="https://www.nasa.gov/history/apollo-11-mission-overview/" target="_blank" rel="noopener noreferrer">NASA – průběh mise ↗</a></li>
+            </ul>
+        </section>
+        <div class="planet-pagination">
+            <a class="button" href="vostok.html">← Vostok 1</a>
+            <a class="button" href="voyager.html">Voyager 1 a 2 →</a>
+        </div>
+    </main>
+    <footer>
+        <p>Space Explorer | Školní projekt 2026</p>
+    </footer>
+</body>
+</html>

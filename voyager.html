@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voyager 1 a 2 | Space Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="planet-detail.css">
+    <link rel="stylesheet" href="mission-detail.css">
+</head>
+<body class="planet-page mission-page">
+    <header>
+        <h1>SPACE EXPLORER</h1>
+        <nav>
+            <a href="index.html">Úvod</a>
+            <a href="planets.html">Planety</a>
+            <a href="missions.html" class="active" aria-current="page">Vesmírné mise</a>
+            <a href="facts.html">Zajímavosti</a>
+            <a href="quiz.html">Kvíz</a>
+            <a href="game.html">Minihra</a>
+            <a href="links.html">Zdroje</a>
+       
+        </nav>
+    </header>
+    <nav class="planet-nav" aria-label="Navigace mise">
+        <a href="missions.html">← Všechny mise</a>
+        <a href="#udaje">Základní údaje</a>
+        <a href="#historie">Historie</a>
+        <a href="#prubeh">Průběh a technika</a>
+        <a href="#vyznam">Význam</a>
+        <a href="#zdroje">Zdroje</a>
+    </nav>
+    <section class="planet-hero">
+        <div class="planet-hero-text">
+            <p class="planet-label">VESMÍRNÉ MISE / 1977</p>
+            <h2>Voyager 1 a 2</h2>
+            <p>Dvojice sond, která prozkoumala vzdálené planety.</p>
+            <a class="button" href="#udaje">Prozkoumat misi ↓</a>
+        </div>
+        <div class="planet-visual">
+            <img class="mission-illustration" src="images/voyager.jpg" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/d/d2/Voyager.jpg';" alt="Archivní fotografie jedné ze sond Voyager">
+        </div>
+    </section>
+    <main>
+        <p class="photo-note">Archivní fotografie jedné ze sond Voyager. Foto: NASA · <a href="https://commons.wikimedia.org/wiki/File:Voyager.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · Public domain (USA).</p>
+        <section id="udaje">
+            <h2>Základní údaje</h2>
+            <div class="planet-facts">
+                <div><small>Start</small><strong>1977</strong></div>
+                <div><small>Provozovatel</small><strong>NASA</strong></div>
+                <div><small>Cíl</small><strong>Vnější planety</strong></div>
+                <div><small>Počet sond</small><strong>2</strong></div>
+            </div>
+        </section>
+        <section class="planet-story" id="historie">
+            <h2>Historie a cíl projektu</h2>
+            <p>Sondy Voyager byly navrženy pro průzkum obřích planet. Vhodné rozmístění planet umožnilo využít gravitační manévry: průlet v blízkosti planety změní dráhu sondy a může jí pomoci pokračovat k dalšímu cíli bez velké spotřeby paliva.</p>
+        </section>
+        <section class="planet-story" id="prubeh">
+            <h2>Průběh a technické řešení</h2>
+            <p>Obě sondy navštívily Jupiter a Saturn. Voyager 2 pokračoval k Uranu v roce 1986 a k Neptunu v roce 1989. Kamery a další přístroje sledovaly atmosféry, prstence, měsíce a magnetická pole. Voyager 1 překročil heliopauzu v roce 2012, Voyager 2 v roce 2018. Tato hranice odděluje oblast převažujícího vlivu slunečního větru od mezihvězdného prostředí.</p>
+        </section>
+        <section class="planet-story" id="vyznam">
+            <h2>Význam pro průzkum vesmíru</h2>
+            <p>Na každé sondě se nachází Zlatá deska se zvuky, hudbou a obrazovými informacemi o Zemi. Vědecká data Voyagerů pomohla změnit naše představy o vnějších planetách. Sondy jsou také příkladem mimořádně dlouhé životnosti kosmických přístrojů.</p>
+            <p>Související planety: <a href="jupiter.html">Jupiter</a>, <a href="saturn.html">Saturn</a>, <a href="uranus.html">Uran</a> a <a href="neptune.html">Neptun</a>.</p>
+        </section>
+        <section class="planet-story" id="zdroje">
+            <h2>Zdroje a fotografie</h2>
+            <p>Informace jsou shrnuty vlastními slovy. Na uvedených stránkách najdeš další podrobnosti a obrazový materiál.</p>
+            <ul>
+                <li><a href="https://science.nasa.gov/mission/voyager/" target="_blank" rel="noopener noreferrer">NASA – Voyager ↗</a></li>
+                <li><a href="https://science.nasa.gov/mission/voyager/planetary-voyage/" target="_blank" rel="noopener noreferrer">NASA – průlety planet ↗</a></li>
+            </ul>
+        </section>
+        <div class="planet-pagination">
+            <a class="button" href="apollo11.html">← Apollo 11</a>
+            <a class="button" href="hubble.html">Hubbleův teleskop →</a>
+        </div>
+    </main>
+    <footer>
+        <p>Space Explorer | Školní projekt 2026</p>
+    </footer>
+</body>
+</html>
